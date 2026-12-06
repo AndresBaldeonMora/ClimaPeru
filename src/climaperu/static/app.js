@@ -1,6 +1,6 @@
 "use strict";
 
-const LINKS = { githubApi: "", githubApp: "", linkedin: "", cv: "" };
+const LINKS = { githubApi: "https://github.com/AndresBaldeonMora/ClimaPeru", githubApp: "https://github.com/AndresBaldeonMora/ClimaPreguntas", linkedin: "https://www.linkedin.com/in/andresbaldeonmora/", cv: "" };
 
 const T = {
   en: {
