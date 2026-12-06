@@ -1,0 +1,18 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - climaperu-data:/data
+    restart: unless-stopped
+
+  ingest:
+    build: .
+    profiles: ["ingest"]
+    command: ["ingest", "--db", "/data/climaperu.db", "--raw-dir", "/data/raw"]
+    volumes:
+      - climaperu-data:/data
+
+volumes:
+  climaperu-data:
